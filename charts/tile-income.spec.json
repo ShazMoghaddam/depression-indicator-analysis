@@ -1,0 +1,42 @@
+{
+  "options": {
+    "background": "#F7F6F2",
+    "color": [
+      "#CC6677",
+      "#332288",
+      "#332288",
+      "#332288",
+      "#117733",
+      "#117733"
+    ],
+    "corners": 12,
+    "decimals": 1,
+    "frame": "none",
+    "heading": "By income, $ · all adults 12.7%",
+    "height": 190,
+    "highlight": "none",
+    "labels": [
+      "<20k",
+      "20–35k",
+      "35–50k",
+      "50–75k",
+      "75–100k",
+      "100k+"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      18.1,
+      13.3,
+      11.6,
+      12.3,
+      11.5,
+      9.3
+    ],
+    "width": 330
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

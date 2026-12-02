@@ -1,0 +1,47 @@
+{
+  "options": {
+    "background": "#F7F6F2",
+    "color": [
+      "#CC6677",
+      "#332288"
+    ],
+    "corners": 12,
+    "decimals": 1,
+    "frame": "none",
+    "heading": "Margin of error by age group, ± percentage points",
+    "height": 210,
+    "labels": [
+      "18–34",
+      "35–44",
+      "45–54",
+      "55–64",
+      "65+"
+    ],
+    "series": [
+      "2018 alone",
+      "2012 to 2016 pooled"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "light",
+    "values": [
+      [
+        4,
+        3.6,
+        4.5,
+        3.8,
+        2.2
+      ],
+      [
+        0.7,
+        0.9,
+        0.9,
+        0.9,
+        0.7
+      ]
+    ],
+    "width": 680
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

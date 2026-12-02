@@ -1,0 +1,39 @@
+{
+  "options": {
+    "background": "#F7F6F2",
+    "color": [
+      "#117733",
+      "#117733",
+      "#CC6677",
+      "#CC6677",
+      "#332288"
+    ],
+    "corners": 12,
+    "decimals": 1,
+    "frame": "none",
+    "heading": "By age · all adults 12.7%",
+    "height": 190,
+    "highlight": "none",
+    "labels": [
+      "18–34",
+      "35–44",
+      "45–54",
+      "55–64",
+      "65+"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      9.2,
+      11.5,
+      14.9,
+      18,
+      13.3
+    ],
+    "width": 330
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
