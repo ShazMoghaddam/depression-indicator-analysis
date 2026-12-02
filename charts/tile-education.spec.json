@@ -1,0 +1,36 @@
+{
+  "options": {
+    "background": "#F7F6F2",
+    "color": [
+      "#332288",
+      "#332288",
+      "#CC6677",
+      "#117733"
+    ],
+    "corners": 12,
+    "decimals": 1,
+    "frame": "none",
+    "heading": "By education · all adults 12.7%",
+    "height": 190,
+    "highlight": "none",
+    "labels": [
+      "No HS",
+      "HS/GED",
+      "Some col.",
+      "Degree"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      13.5,
+      12.7,
+      14.6,
+      11
+    ],
+    "width": 330
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

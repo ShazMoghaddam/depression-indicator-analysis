@@ -1,0 +1,39 @@
+{
+  "options": {
+    "background": "#F7F6F2",
+    "color": [
+      "#117733",
+      "#117733",
+      "#332288",
+      "#CC6677",
+      "#CC6677"
+    ],
+    "corners": 12,
+    "decimals": 1,
+    "frame": "none",
+    "heading": "By race/ethnicity · all adults 12.7%",
+    "height": 190,
+    "highlight": "none",
+    "labels": [
+      "Asian/PI",
+      "Hispanic",
+      "Black",
+      "White",
+      "Other"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      5.1,
+      10.5,
+      13.2,
+      15.8,
+      20
+    ],
+    "width": 330
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

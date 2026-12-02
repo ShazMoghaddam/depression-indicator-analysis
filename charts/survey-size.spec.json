@@ -1,0 +1,45 @@
+{
+  "options": {
+    "background": "#F7F6F2",
+    "color": [
+      "#332288",
+      "#332288",
+      "#332288",
+      "#332288",
+      "#332288",
+      "#CC6677",
+      "#332288"
+    ],
+    "corners": 12,
+    "decimals": 1,
+    "frame": "none",
+    "heading": "People who answered the survey each year",
+    "height": 210,
+    "highlight": "none",
+    "labels": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "k",
+    "theme": "light",
+    "values": [
+      16.4,
+      12.9,
+      9.8,
+      14.3,
+      11.9,
+      8.1,
+      11
+    ],
+    "width": 680
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
